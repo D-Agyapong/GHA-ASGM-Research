@@ -11,8 +11,8 @@ Code for a remote sensing study of land-cover change and the spread of artisanal
 2. **Segmentation:** Image objects are created from the red, green,  blue and NIR bands.
 3. **Classification:** A supervised Random Forest model assigns each object to one of four classes: vegetation, built-up, ASGM, and waterbodies.
 4. **Change analysis:** Transition matrices and maps for 2020–2024.
-5. **Transition modelling:** Binary logistic regression of change from any non-mining class (0) to ASGM (1).
-   - Predictors: distance to rivers and roads, land cover, geology, soil texture, elevation, TPI, DEM, and population density.
+5. **Transition modelling:** Binary logistic regression of change from any non-mining class to ASGM.
+   - Predictors: distance to rivers and roads, land cover, geology, soil texture, elevation, TPI, and population density.
    - Calibration on 2020–2022 and temporal validation on 2022–2024.
    - Spatial thinning using Moran's I to reduce spatial autocorrelation.
 
@@ -32,9 +32,9 @@ Coordinate reference system: WGS 84 / UTM Zone 30N (EPSG:32630).
 
 ## Requirements
 
-- R packages: terra, sf, gstat, spdep, pROC, broom, dplyr, ggplot2
-- Google Earth Engine account (for predictor processing)
-- QGIS (for map layouts)
+- R packages (specified in scripts)
+- Google Earth Engine account 
+- QGIS 
 
 ## Citation
 If you use this code, please cite: [Author, Year, Zenodo DOI]. See `CITATION.cff`.
