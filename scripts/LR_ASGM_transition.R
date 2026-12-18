@@ -1,5 +1,5 @@
 
-# Logistic regression on land-cover change 
+# Logistic regression on ASGM transitions
 
 # Load required packages (install if needed)
 
