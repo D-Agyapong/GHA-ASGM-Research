@@ -369,7 +369,7 @@ print(combined_plot)
 
 # 3. Save
 ggsave(
-  "C:/Users/DAGYAPO/OneDrive - UvA/prediction/odds_ratios_three_catchments.png",
+  "output/catchments.png",
   plot = combined_plot,
   width = 30,
   height = 25,
