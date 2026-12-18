@@ -1,0 +1,17 @@
+Variable;Description;Type;Resolution;Source
+Lulc;Land-cover maps of vegetation, built-up, ASGM, and waterbodies;Categorical;10 m;Random Forest classified maps
+transition;Change to ASGM.   1 = non-mining class changed to ASGM                            0 = no change ;Binary;10m;Derived from classified maps
+pop_density;Population density;Numeric;30 arc-second (~1 km);CIESIN, Columbia University (GPWv4.11, 2018)
+elevation;Elevation from the digital elevation model;Numeric;30 m;European Space Agency & Airbus (2022), Copernicus DEM
+tpi;Topographic position index (multi-scale);Numeric;90 m;Global ALOS mTPI (Theobald et al., 2015)
+dist_river;Euclidean distance to the nearest river;Numeric;N/A (vector);Humanitarian OpenStreetMap Team (2026)
+dist_road;Euclidean distance to the nearest road;Numeric;N/A (vector);Humanitarian OpenStreetMap Team (2026a)
+geology;Geological unit;Categorical;N/A (vector);CSIR – Soil Research Institute (2023)
+soil_texture;Soil texture class, 0–20 cm depth;Categorical;30 m;iSDAsoil data for Africa (Hengl et al., 2020)
+;;;;
+Class decription  and refernece source;;;;
+Class;Description;Reference data source;;
+ASGM;Areas used for surface mining, mostly characterised by dugouts or pits and very turbid water;Coordinates collected during a field visit, January–March 2026;;
+Waterbody;Areas covered with water, including rivers, lakes, and lagoons;Ghana river-network data (Humanitarian OpenStreetMap Team, 2026b);;
+Built-up;Human settlements characterised by buildings and paved roads;Ghana populated-places data (Humanitarian OpenStreetMap Team, 2026c);;
+Vegetation;Green areas, including both closed and open vegetation types as identified in the ESA WorldCover classification;ESA 2020 land-cover map, excluding built-up areas and permanent waterbodies (Zanaga et al., 2021);;
