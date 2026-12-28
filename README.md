@@ -18,9 +18,9 @@ Code for a remote sensing study of land-cover change and the spread of artisanal
 
 ## Repository structure
 
-    ├── scripts/            # R and Google Earth Engine code
     ├── data_dictionary/    # Variable descriptions and units
     ├── figures/            # Output figures
+    ├── scripts/            # R and Google Earth Engine code
     ├── CITATION.cff
     └── README.md
 
